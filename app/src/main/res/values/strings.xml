@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">VYRO</string>
+    <string name="app_slogan">Connect • Share • Discover</string>
+    <string name="sign_in_google">Masuk dengan Google</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_create">Buat</string>
+    <string name="nav_notifications">Notifikasi</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_reels">Video</string>
+    <string name="nav_messages">Pesan</string>
+    <string name="owner_dashboard">Dashboard Super Owner</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="empty_feed_title">Belum ada postingan</string>
+    <string name="empty_feed_subtitle">Jadilah yang pertama membagikan momen atau pemikiran di VYRO.</string>
+</resources>

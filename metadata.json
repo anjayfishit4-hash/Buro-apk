@@ -1,0 +1,6 @@
+{
+  "name": "VYRO",
+  "description": "VYRO - Connect, Share & Discover social media app combining photo/text feeds, short videos, real-time chat, badges, and super owner moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
